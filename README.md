@@ -1,18 +1,32 @@
-# EV Population Database Design
+# EV Population Database
 
-Relational database project for UMD's INST327 (Database Design and Modeling), 
-built as part of a team of 7 analyzing Washington State electric vehicle 
-registration data.
+A relational MySQL database built from 150,000+ Washington State electric vehicle registration records, with a full entity-relationship diagram (ERD) and SQL queries that compare 10+ regional markets.
 
-## What this includes
-- ERD (entity-relationship diagram) for the database schema
-- SQL backup/schema file
-- Analytical SQL queries across regional EV markets
-- Final written project report (modeling document)
+Built for INST327 (Database Design & Modeling) at the University of Maryland as part of a 7-person team.
 
-## Tech used
-MySQL, SQL, data modeling
+## What it shows
+- Relational schema design for a large public dataset
+- A complete ERD documenting tables, keys and relationships
+- Analytical SQL queries across 10+ regional markets
 
-## My contribution
-Collaborated on schema design and wrote analytical queries used in the 
-team's policy-reporting presentation.
+![ERD](REPLACE: drag your ERD image here)
+
+## My role
+REPLACE: 2-3 sentences on what you personally did (for example: schema design, data loading, specific queries).
+
+## Example query and result
+```sql
+REPLACE: paste one query you are proud of
+```
+REPLACE: one sentence on what it found.
+
+## Run it
+1. Install MySQL 8+
+2. REPLACE: how to create the database and load the data (file names and commands)
+3. REPLACE: how to run the queries
+
+## Data
+REPLACE: name and link of the source dataset (Washington State EV population data).
+
+## Tech
+MySQL, SQL, ERD design
